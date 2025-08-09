@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>How to Lose Weight</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 20px;
+      background: #f0f8ff;
+      color: #333;
+      line-height: 1.6;
+    }
+    header {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+    h1 {
+      color: #2c3e50;
+      font-size: 2.8em;
+      margin-bottom: 5px;
+    }
+    nav a {
+      margin: 0 15px;
+      color: #2a9d8f;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 1.1em;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    section {
+      margin-bottom: 50px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid #ddd;
+    }
+    h2 {
+      color: #264653;
+      border-bottom: 3px solid #2a9d8f;
+      padding-bottom: 8px;
+      margin-bottom: 20px;
+      font-size: 2em;
+    }
+    ul {
+      list-style-type: disc;
+      margin-left: 25px;
+      margin-bottom: 20px;
+    }
+    p {
+      margin-bottom: 15px;
+      font-size: 1.1em;
+    }
+    footer {
+      text-align: center;
+      color: #aaa;
+      font-size: 0.9em;
+      border-top: 1px solid #ddd;
+      padding-top: 20px;
+      margin-top: 40px;
+    }
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 20px auto 30px;
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+    .tip-highlight {
+      background-color: #d0f0ed;
+      border-left: 6px solid #2a9d8f;
+      padding: 10px 15px;
+      margin-bottom: 25px;
+      font-weight: bold;
+      font-size: 1.15em;
+      border-radius: 4px;
+    }
+    a.email-link {
+      color: #2a9d8f;
+      font-weight: bold;
+      text-decoration: none;
+    }
+    a.email-link:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>How to Lose Weight</h1>
+    <nav>
+      <a href="#tips">Tips</a>
+      <a href="#diet">Diet</a>
+      <a href="#exercise">Exercise</a>
+      <a href="#motivation">Motivation</a>
+      <a href="#resources">Resources</a>
+    </nav>
+  </header>
+
+  <section id="tips">
+    <h2>General Tips for Weight Loss</h2>
+    <div class="tip-highlight">Remember: Consistency beats perfection! Make small, sustainable changes.</div>
+    <ul>
+      <li><strong>Set Realistic Goals:</strong> Aim for 1-2 pounds of weight loss per week.</li>
+      <li><strong>Track Your Progress:</strong> Use apps or journals to log food and activity.</li>
+      <li><strong>Hydrate:</strong> Drink at least 8 glasses of water a day to boost metabolism.</li>
+      <li><strong>Sleep Well:</strong> Aim for 7-9 hours of quality sleep every night.</li>
+      <li><strong>Manage Stress:</strong> Stress can cause emotional eating, so find healthy outlets.</li>
+      <li><strong>Avoid Fad Diets:</strong> Focus on long-term lifestyle changes, not quick fixes.</li>
+    </ul>
+    <img src="https://images.unsplash.com/photo-1505751172876-fa1923c5c528?auto=format&fit=crop&w=900&q=80" alt="Healthy lifestyle" />
+  </section>
+
+  <section id="diet">
+    <h2>Healthy Diet</h2>
+    <p>A balanced diet fuels your body and supports weight loss:</p>
+    <ul>
+      <li><strong>Eat More Whole Foods:</strong> Vegetables, fruits, lean proteins (chicken, fish, beans), and whole grains.</li>
+      <li><strong>Limit Processed Foods:</strong> Avoid foods high in sugar, salt, and unhealthy fats.</li>
+      <li><strong>Control Portions:</strong> Use smaller plates and avoid eating straight from the package.</li>
+      <li><strong>Plan Meals:</strong> Prepare meals ahead to avoid last-minute unhealthy choices.</li>
+      <li><strong>Mindful Eating:</strong> Eat slowly and without distractions to notice fullness cues.</li>
+    </ul>
+    <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=900&q=80" alt="Healthy balanced meal" />
+    <p><strong>Sample Healthy Meal Plan:</strong></p>
+    <ul>
+      <li>Breakfast: Oatmeal with berries and a sprinkle of nuts.</li>
+      <li>Lunch: Grilled chicken salad with mixed greens and olive oil dressing.</li>
+      <li>Snack: Greek yogurt with honey.</li>
+      <li>Dinner: Baked salmon with steamed broccoli and quinoa.</li>
+    </ul>
+  </section>
+
+  <section id="exercise">
+    <h2>Exercise</h2>
+    <p>Physical activity helps burn calories and improve overall health:</p>
+    <ul>
+      <li><strong>Cardio Exercises:</strong> Walking, jogging, cycling, swimming — aim for 150 minutes weekly.</li>
+      <li><strong>Strength Training:</strong> Build muscle with weights, resistance bands, or bodyweight exercises twice a week.</li>
+      <li><strong>Flexibility & Balance:</strong> Yoga and stretching help prevent injury and improve movement.</li>
+      <li><strong>Find Fun Activities:</strong> Dancing, hiking, or sports make exercise enjoyable and easier to stick with.</li>
+    </ul>
+    <img src="https://images.unsplash.com/photo-1554284126-32bfb2915f16?auto=format&fit=crop&w=900&q=80" alt="Exercise and fitness" />
+  </section>
+
+  <section id="motivation">
+    <h2>Motivation</h2>
+    <p>Staying motivated is key to long-term success:</p>
+    <ul>
+      <li><strong>Set Clear Goals:</strong> Write down your why and keep it visible.</li>
+      <li><strong>Celebrate Progress:</strong> Reward yourself with non-food treats for milestones.</li>
+      <li><strong>Support System:</strong> Share your goals with friends or join a community.</li>
+      <li><strong>Visual Reminders:</strong> Use vision boards or motivational quotes.</li>
+      <li><strong>Track Improvements:</strong> Focus on how you feel, clothes fit, and energy levels — not just the scale.</li>
+    </ul>
+    <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=900&q=80" alt="Motivation and goal setting" />
+  </section>
+
+  <section id="resources">
+    <h2>Additional Resources</h2>
+    <p>Want to learn more? Check out these trusted websites and tools:</p>
+    <ul>
+      <li><a href="https://www.choosemyplate.gov/" target="_blank" rel="noopener">ChooseMyPlate.gov</a> – Nutrition guidance from the USDA.</li>
+      <li><a href="https://www.cdc.gov/healthyweight/index.html" target="_blank" rel="noopener">CDC Healthy Weight</a> – Information from the Centers for Disease Control and Prevention.</li>
+      <li><a href="https://www.myfitnesspal.com/" target="_blank" rel="noopener">MyFitnessPal</a> – Popular app for tracking food and exercise.</li>
+      <li><a href="https://www.healthline.com/nutrition/how-to-lose-weight-as-fast-as-possible" target="_blank" rel="noopener">Healthline: How to Lose Weight</a> – Expert-backed tips and advice.</li>
+    </ul>
+    <p>If you have questions or want to connect, email me at <a href="mailto:healthy@living.com" class="email-link">healthy@living.com</a>.</p>
+  </section>
+
+  <footer>
+    &copy; 2025 Healthy Living. All rights reserved.
+  </footer>
+
+</body>
+</html>
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Marques Lester - Profile</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header>
+  <div class="home-icon" title="Home">🏠</div>
+  <div class="profile-name">Marques Lester</div>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#projects">Project details</a>
+    <a href="#skills">Skills</a>
+    <a href="#recommendations">Recommendations</a>
+  </nav>
+</header>
+
+<main>
+  <section id="about">
+    <h2>About Me</h2>
+    <img class="profile-pic" src="https://i.pravatar.cc/150?u=marques" alt="Profile Image" />
+    <h3>Marques Lester</h3>
+    <p>Hello! I’m Marques Lester, a passionate learner and developer eager to grow my skills in web development. I love creating beautiful and functional websites.</p>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <ul class="skills-list">
+      <li><img src="https://img.icons8.com/color/48/000000/html-5.png" alt="HTML5" /> HTML5</li>
+      <li><img src="https://img.icons8.com/color/48/000000/css3.png" alt="CSS3" /> CSS3</li>
+      <li><img src="https://img.icons8.com/color/48/000000/javascript.png" alt="JavaScript" /> JavaScript</li>
+      <li><img src="https://img.icons8.com/color/48/000000/react-native.png" alt="React" /> React</li>
+      <li><img src="https://img.icons8.com/color/48/000000/nodejs.png" alt="Node.js" /> Node.js</li>
+    </ul>
+  </section>
+
+  <section id="projects">
+    <h2>Project details</h2>
+    <ul class="projects-list">
+      <li><strong>Portfolio Website</strong>: Built a personal portfolio using HTML, CSS, and JavaScript to showcase my work.</li>
+      <li><strong>Todo App</strong>: Created a responsive todo list app with React and local storage support.</li>
+      <li><strong>Chat Application</strong>: Developed a realtime chat app using Node.js and Socket.io.</li>
+    </ul>
+  </section>
+
+  <section id="recommendations">
+    <h2>Recommendations</h2>
+    <ul id="recommendation-list" class="recommendations-list">
+      <li>“Marques is a hardworking developer with great attention to detail.” – Sarah K.</li>
+      <li>“Excellent teamwork and communication skills demonstrated in project collaborations.” – David P.</li>
+      <li>“Creative problem solver who delivers quality results on time.” – Amanda L.</li>
+    </ul>
+
+    <h3>Add a new recommendation:</h3>
+    <form id="recommendation-form">
+      <textarea id="new-recommendation" rows="3" placeholder="Write your recommendation here..." required></textarea><br />
+      <button type="submit">Submit Recommendation</button>
+    </form>
+  </section>
+</main>
+
+<!-- Popup -->
+<div id="popup" class="popup-hidden">
+  <p>Thank you for submitting a recommendation!</p>
+  <button id="close-popup">Close</button>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+
+
+
